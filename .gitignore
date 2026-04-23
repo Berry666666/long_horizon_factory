@@ -1,0 +1,19 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment files
+.env
+
+# OS/editor artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime outputs
+output/planning_dataset.jsonl
+output/generated_topics.txt
